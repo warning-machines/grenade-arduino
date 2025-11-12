@@ -67,7 +67,7 @@ double get_charge() {
 }
 
 int get_charge_percent(double charge_volts) {
-  return (charge_volts - 3.6) / (4.1 - 3.6) * 100;
+  return round((charge_volts - 3.6) / (4.1 - 3.6) * 10) * 10;
 }
 
 void render_armed() {
